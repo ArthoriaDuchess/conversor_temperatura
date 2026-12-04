@@ -21,7 +21,14 @@ def F_paraK(F):
 def K_paraF(K):
     F = (K - 273.15)*9/5 + 32
     return F
-    
+
+def C_paraR(C):
+    R = (C * 21 / 40) + 7.5
+    return R
+
+def R_paraC(R):
+    C = (R - 7.5) * 40 / 21
+    return C
 
 def menu():
     while True:
@@ -32,6 +39,8 @@ def menu():
         print("4 - Fahrenheit para Celsius")
         print("5 - Fahrenheit para Kelvin")
         print("6 - Kelvin para Fahrenheit")
+        print("7 - Celsius para RØme")
+        print("8 - RØmer para Celsius")
         
         op = int(input("Selecione uma opção: "))
         
@@ -50,9 +59,15 @@ def menu():
         if op==5:
             F=float(input("Graus Fahrenheit: "))
             print("Convertido: ", F_paraK(F), "graus Kelvin\n")
-        elif op == 6:
+        if op == 6:
             K = float(input("Graus Kelvin: "))
             print("Convertido: ", K_paraF(K), "graus Fahrenheit\n")
+        if op == 7:
+            C = float(input("Graus Celsius: "))
+            print("Convertido: ", C_paraR(C), "graus RØmer\n")
+        if op== 8:
+            R = float(input("Graus RØmer: "))
+            print("Convertido: ", R_paraC(R), "graus Celsius")
                       
         else:
             print("Opção invalida!")
