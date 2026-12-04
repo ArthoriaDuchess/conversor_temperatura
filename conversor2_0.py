@@ -1,15 +1,12 @@
 def K_paraC(K):
     C = K - 273.15
     return C
-
 def C_paraK(C):
     K = C + 273.15
     return K
-
 def C_paraF(C):
     F = (C*9/5) +32
     return F
-
 def F_paraC(F):
     C = (F-32)*5/9
     return C
@@ -21,8 +18,7 @@ def menu():
         print("2 - Celsius para Kelvin")
         print("3 - Celsius para Fahrenheit")
         print("4 - Fahrenheit para Celsius")
-        
-        
+            
         op = int(input("Selecione uma opção: "))
         
         if op ==1:
@@ -39,5 +35,4 @@ def menu():
             print("Convertido: ", F_paraC(F), "graus Celsius\n")
         else:
             print("Opção invalida!")
-
 menu()
