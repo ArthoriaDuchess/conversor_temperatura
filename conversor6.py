@@ -52,6 +52,14 @@ def Re_paraC(Re):
     C = Re * 1.25
     return C
 
+def C_paraRa(C):
+    Ra = (C * 9 / 5) + 491.67
+    return Ra
+
+def Ra_paraC(Ra):
+    C = (Ra - 491.67) * 5 / 9
+    return C
+
 
 def menu():
     while True:
@@ -70,6 +78,8 @@ def menu():
         print("12 - Delisle para Celsius")
         print("13 - Celsius para Réaumur")
         print("14 - Réaumur para Celsius")
+        print("15 - Celsius para Rankine")
+        print("16 - Rankine para Celsius")
         
         op = int(input("Selecione uma opção: "))
         
@@ -115,6 +125,12 @@ def menu():
         if op== 14:
             Re = float(input("Graus Réaumur"))
             print("Convertido: ", Re_paraC(Re), "graus Celsius")
+        if op== 15:
+            C = float(input("Graus Celsius: "))
+            print("Convertido: ", C_paraRe(C), "graus Rankine")
+        if op== 16:
+            Ra = float(input("Graus Rankine: "))
+            print("Convertido: ", Ra_paraC(Ra), "graus Celsius")
                       
         else:
             print("Opção invalida!")
