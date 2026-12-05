@@ -123,11 +123,11 @@ def menu():
             C = float(input("Graus Celsius: "))
             print("Convertido: ", C_paraRe(C), "graus Réaumur")
         if op== 14:
-            Re = float(input("Graus Réaumur"))
+            Re = float(input("Graus Réaumur: "))
             print("Convertido: ", Re_paraC(Re), "graus Celsius")
         if op== 15:
             C = float(input("Graus Celsius: "))
-            print("Convertido: ", C_paraRe(C), "graus Rankine")
+            print("Convertido: ", C_paraRa(C), "graus Rankine")
         if op== 16:
             Ra = float(input("Graus Rankine: "))
             print("Convertido: ", Ra_paraC(Ra), "graus Celsius")
