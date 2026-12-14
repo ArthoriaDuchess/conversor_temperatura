@@ -2,7 +2,7 @@ fila = []
 
 while True:
     
-    print("\n====== Menu de Escolhas ======4")
+    print("\n====== Menu de Escolhas ======")
     print(f"\n1 - Para adicionar o item a fila\n")
     print(f"2 - Para remover o item da fila\n")
     print(f"3 - para ver a fila\n")
@@ -32,3 +32,5 @@ while True:
     if opcao == 4:
         print("Saindo do programa")
         break
+    
+    
